@@ -1,0 +1,21 @@
+# Source files (we publish compiled dist/)
+src/
+
+# Config files
+tsconfig.json
+.gitignore
+.eslintrc*
+.prettierrc*
+
+# Development
+*.log
+.DS_Store
+.env*
+coverage/
+.idea/
+.vscode/
+
+# Tests
+**/*.test.ts
+**/*.spec.ts
+__tests__/
